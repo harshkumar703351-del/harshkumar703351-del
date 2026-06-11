@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Harsh Kumar 👋
 
-<!--
-**harshkumar703351-del/harshkumar703351-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 IT Undergraduate
 
-Here are some ideas to get you started:
+💻 Currently Learning
+- C Programming
+- Python
+- Web Development
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Interests
+- Software Development
+- Problem Solving
+- Open Source
+
+📚 Goals
+- Build Real-World Projects
+- Strengthen Programming Skills
+- Contribute to Open Source Projects
+
+Thanks for visiting my profile!
+
+
